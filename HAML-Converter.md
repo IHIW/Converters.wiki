@@ -12,5 +12,6 @@ This script is supposed to convert export files from Immucor MatchIT! and One La
 # Deployment
 AWS Toolkit extension for Visual Studio allows direct deployment to AWS account:
 * Setup profile for AWS (access key, secret key, region) in Visual Studio
+  * AWS account with API access (not console access) is required
 * Select "Publish to AWS Lambda" on the project
 * Keep settings (TODO: versioning)
